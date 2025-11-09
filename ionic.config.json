@@ -1,0 +1,7 @@
+{
+  "name": "avaIII",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
